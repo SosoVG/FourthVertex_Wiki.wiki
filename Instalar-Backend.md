@@ -9,6 +9,17 @@ Para poder acceder al servidor es necesario mover el projecto a la carpeta `htdo
 1. Renombrar el archivo `.env.example` situado en la carpeta del projecto de Laravel por `.env`.
 2. En el archivo `.env` sustituir `DB_DATABASE=homestead` por `DB_DATABASE=fourth_vertex`, `DB_USERNAME=homestead` por `DB_USERNAME=root` y `DB_PASSWORD=secret` por `DB_PASSWORD=`.
 3. Ejecutamos el comando `php artisan jwt:secret` para generar la clave privada del projecto y el comando `php artisan key:generate` para generar la clave del projecto.
+4. Es necesario crear un nuevo host virtual en XAMPP, para ello vamos a `{carpeta de instalacion de xampp}\apache\conf\extra\httpd-vhosts.conf` y añadimos:
+```
+<VirtualHost *:80>
+DocumentRoot "C:\xampp\htdocs\public"
+    <Directory "C:\xampp\htdocs\laravel">
+	Options Indexes FollowSymLinks
+	AllowOverride All
+	Require all granted
+    </Directory>
+</VirtualHost>
+```
 
 # La base de datos
 1. Ejecutar el script de SQL `CREATE DATABASE lorwen_share;`.
