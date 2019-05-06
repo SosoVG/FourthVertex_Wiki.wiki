@@ -12,7 +12,7 @@ Para poder acceder al servidor es necesario mover el projecto a la carpeta `htdo
 4. Es necesario crear un nuevo host virtual en XAMPP, para ello vamos a `{carpeta de instalacion de xampp}\apache\conf\extra\httpd-vhosts.conf` y añadimos:
 ```
 <VirtualHost *:80>
-DocumentRoot "C:\xampp\htdocs\public"
+    DocumentRoot "C:\xampp\htdocs\public"
     <Directory "C:\xampp\htdocs\laravel">
 	Options Indexes FollowSymLinks
 	AllowOverride All
