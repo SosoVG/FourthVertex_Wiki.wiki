@@ -23,4 +23,4 @@ Para poder acceder al servidor es necesario mover el projecto a la carpeta `htdo
 
 # La base de datos
 1. Ejecutar el script de SQL `CREATE DATABASE lorwen_share;`.
-2. Ejecutar el comando `php artisan migration` sobre el projecto de Laravel.
+2. Ejecutar el comando `php artisan migrate` sobre el projecto de Laravel.
