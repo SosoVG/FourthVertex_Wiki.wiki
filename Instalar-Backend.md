@@ -25,6 +25,7 @@ Para poder acceder al servidor es necesario mover el projecto a la carpeta `htdo
 memory_limit = 512M
 upload_max_filesize = 512M
 ``` 
+7. Para el sistema de archivos de Laravel, es necesario ejecutar el comando `php artisan storage:link` en la carpeta de servidor.
 
 # La base de datos
 1. Ejecutar el script de SQL `CREATE DATABASE lorwen_share;`.
