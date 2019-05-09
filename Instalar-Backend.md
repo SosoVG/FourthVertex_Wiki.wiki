@@ -20,6 +20,11 @@ Para poder acceder al servidor es necesario mover el projecto a la carpeta `htdo
     </Directory>
 </VirtualHost>
 ```
+5. Debido al tamaño de los archivos que van a ser subido (modelos y imagenes). Es necesario incrementar el tamaño de subida máxima, para ello vamos a incrementar los parametros:
+```
+memory_limit = 512M
+upload_max_filesize = 512M
+``` 
 
 # La base de datos
 1. Ejecutar el script de SQL `CREATE DATABASE lorwen_share;`.
