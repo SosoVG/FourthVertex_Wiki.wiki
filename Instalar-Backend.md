@@ -26,7 +26,7 @@ memory_limit = 512M
 upload_max_filesize = 512M
 ``` 
 7. Para el sistema de archivos de Laravel, es necesario ejecutar el comando `php artisan storage:link` en la carpeta de servidor.
-8. Para poder descargarse archivos es necesario habilitar archivos zip en el servidor, para ello vamos a descargarnos `php-zip.dll` [link](https://windows.php.net/downloads/pecl/releases/zip/1.12.4/php_zip-1.12.4-5.3-nts-vc9-x86.zip) y luego vamos a activarlo añadiendo a php.ini de xampp `extension=php_zip.dll` y reiniciamos xampp.
+8. Para poder descargarse archivos es necesario habilitar archivos zip en el servidor, para ello vamos a descargarnos `php-zip.dll` [link](https://windows.php.net/downloads/pecl/releases/zip/1.12.4/php_zip-1.12.4-5.3-nts-vc9-x86.zip) y meterlo en la carpeta de `{carpeta de instalación de xampp}\php\ext` y luego vamos a activarlo añadiendo a php.ini de xampp `extension=php_zip.dll` y reiniciamos xampp.
 
 # La base de datos
 1. Ejecutar el script de SQL `CREATE DATABASE fourth_vertex;`.
